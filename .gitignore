@@ -1,0 +1,7 @@
+# Local Gno toolchain checkout, binaries and Go caches (see `make tools`)
+.tools/
+
+# Deploy staging area written by scripts/deploy.sh
+build/
+
+.DS_Store
