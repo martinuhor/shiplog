@@ -4,7 +4,7 @@ A public log for projects on Gno.land. Register a project, add a milestone when 
 
 Live on onyx-1: [onyx.testnets.gno.land/r/g1ekzkpuu2d8yk5l3cp5lr5fgvetv639lqegn3gu/shiplog](https://onyx.testnets.gno.land/r/g1ekzkpuu2d8yk5l3cp5lr5fgvetv639lqegn3gu/shiplog)
 
-The project on that page was registered, shipped, reviewed, and endorsed with transactions on 8 December 2026. Demo video: not recorded yet.
+The project on that page was registered, shipped, reviewed, and endorsed with transactions on 8 December 2026. [Demo video](https://www.loom.com/share/d64e7967e1ce4424ab1ed001b4036686).
 
 ![Home page](docs/home.png)
 
